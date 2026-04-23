@@ -1,6 +1,6 @@
 # 🧑‍💻 Student Team Members Management App
 
-> SRMIST · 21CSS301T – Full Stack Development · CLAT-2 Group Task · 2024-25 Even
+> SRMIST · 21CSS301T – Full Stack Development · CLAT-2 Group Task · 2025-26 Even
 
 A full-stack MERN application to manage student team members with profile photo uploads, built with **React.js**, **Node.js**, **Express**, and **MongoDB**.
 
@@ -144,12 +144,13 @@ http://localhost:5000/api/members/6650abc123...
 
 ## 👥 Team
 
-**Team Name:** *(replace with your team name)*
+**Team Name:** *Alpha Dev Squad*
 
 | Name | Reg. No. | Role |
 |------|----------|------|
-|  |  |  |
-|  |  |  |
+|Hardik Patidar|RA2311027010088|Full Stack Developer|
+|Jaibrat Yadav|RA2311027010103|Backend Developer|
+|KBhavya|RA2311027010113|Frontend Developer|
 
 ---
 
